@@ -26,7 +26,7 @@ const SubjectsList = () => {
         {
             field: "name",
             operator: "contains" as const,
-            value: setSearchQuery
+            value: searchQuery
         }
     ]: [];
 
@@ -101,9 +101,9 @@ const SubjectsList = () => {
                         </SelectTrigger>
                         <SelectContent>
                             <SelectItem value="all">All Departments</SelectItem>
-                            {[DEPARTMENTS_OPTIONS.map(dept => (
-                                <SelectItem key={dept.value} value={dept.value}>{dept.label}</SelectItem>
-                            ))]}
+                            {DEPARTMENTS_OPTIONS.map((dept) => (
+                                <SelectItem key={dept.value} value={dept.label}>{dept.label}</SelectItem>
+                            ))}
                         </SelectContent>
                     </Select>
 
