@@ -5,7 +5,7 @@ import { ListView } from "@/components/refine-ui/views/list-view";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
-import { DEPARTMENTS_OPTIONS } from "@/constants";
+import { DEPARTMENT_OPTIONS } from "@/constants";
 import { Subjects } from "@/types";
 import { useTable } from "@refinedev/react-table";
 import { ColumnDef } from "@tanstack/react-table";
@@ -101,7 +101,7 @@ const SubjectsList = () => {
                         </SelectTrigger>
                         <SelectContent>
                             <SelectItem value="all">All Departments</SelectItem>
-                            {[DEPARTMENTS_OPTIONS.map(dept => (
+                            {[DEPARTMENT_OPTIONS.map(dept => (
                                 <SelectItem key={dept.value} value={dept.value}>{dept.label}</SelectItem>
                             ))]}
                         </SelectContent>
